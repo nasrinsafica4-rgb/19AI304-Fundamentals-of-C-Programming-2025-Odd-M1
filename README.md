@@ -4,7 +4,7 @@
 ## 2. Implementation of different categories of operators.
 # Ex.No:1
   Build a C program to demonstrate the usage of different types of literals: integer, float, character, and string.  
-# Date : 
+# Date :10/10/2026 
 # Aim:
 To build a C program that prints integer, float,character, and string literals on the console using the printf() function.
 # Algorithm:
@@ -26,8 +26,36 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    // Integer literal
+    int age = 20;
+
+    // Floating-point literal
+    float price = 99.50f;
+
+    // Character literal
+    char grade = 'A';
+
+    // String literal
+    char name[] = "John";
+
+    printf("Different Types of Literals in C\n");
+    printf("--------------------------------\n");
+
+    printf("Integer Literal: %d\n", age);
+    printf("Float Literal: %.2f\n", price);
+    printf("Character Literal: %c\n", grade);
+    printf("String Literal: %s\n", name);
+
+    return 0;
+}
 # Output:
-# Result: 
+<img width="1893" height="927" alt="image" src="https://github.com/user-attachments/assets/a9f87497-ca56-44bb-81ba-9ca953db71b7" />
+
+# Result:
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
 
@@ -35,7 +63,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-1- Module 1 - FoC
 # Ex.No:2
   Build a C program to display the value of a macro constant and a constant variable.
-# Date : 
+# Date : 10/10/2026
 # Aim:
   To build a C program that demonstrates the use of macro constants and constant variables.
 # Algorithm:
@@ -57,7 +85,26 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+
+#include <stdio.h>
+
+// Macro constant
+#define PI 3.14159
+
+int main()
+{
+    // Constant variable
+    const int MAX = 100;
+
+    printf("Macro Constant (PI) = %f\n", PI);
+    printf("Constant Variable (MAX) = %d\n", MAX);
+
+    return 0;
+}
+
 # Output:
+<img width="1908" height="990" alt="image" src="https://github.com/user-attachments/assets/4ed78188-1822-4818-a290-d6db5f5640fd" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -66,7 +113,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-1- Module 1 - FoC
 # Ex.No:3
   Build a C program to demonstrate the use of different data types such as int, float, double, and char, and display their values using printf().
-# Date : 
+# Date :10/10/2026 
 # Aim:
   To build a C program that declares variables of various data types—integer, float, double, and character—initializes them, and prints their values on the screen.
 # Algorithm:
@@ -81,14 +128,39 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+
+#include <stdio.h>
+
+int main()
+{
+    int age = 20;
+    float salary = 25000.50f;
+    double distance = 12345.6789;
+    char grade = 'A';
+
+    printf("Different Data Types in C\n");
+    printf("-------------------------\n");
+
+    printf("Integer value: %d\n", age);
+    printf("Float value: %.2f\n", salary);
+    printf("Double value: %.4lf\n", distance);
+    printf("Character value: %c\n", grade);
+
+    return 0;
+}
+
 # Output:
-# Result: 
+<img width="1893" height="911" alt="image" src="https://github.com/user-attachments/assets/14c16fb7-acac-4e3f-b4ab-a60e3a7678ae" />
+
+# Result:
+Thus, the C program to demonstrate different data types such as int, float, double, and char was successfully executed, and their values were displayed using the printf() function.
+
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
 # IAPR-1- Module 1 - FoC
 # Ex.No:4
   Build a C program to perform arithmetic and bitwise operations on two integers entered by the user. The program should display: Arithmetic operations: addition, subtraction, multiplication, division, and remainder. Bitwise operations: AND, OR, XOR, left shift, right shift, and NOT.
-# Date : 
+# Date :10/10/2026
 # Aim:
   To build a C program that takes two integers as input and demonstrates the arithmetic and bitwise operations, displaying the results of each operation.
 # Algorithm:
@@ -120,7 +192,40 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+
+#include <stdio.h>
+
+int main()
+{
+    int a = 10, b = 5;
+
+    printf("First Number = %d\n", a);
+    printf("Second Number = %d\n", b);
+
+    // Arithmetic Operations
+    printf("\n--- Arithmetic Operations ---\n");
+    printf("Addition = %d\n", a + b);
+    printf("Subtraction = %d\n", a - b);
+    printf("Multiplication = %d\n", a * b);
+    printf("Division = %d\n", a / b);
+    printf("Remainder = %d\n", a % b);
+
+    // Bitwise Operations
+    printf("\n--- Bitwise Operations ---\n");
+    printf("AND = %d\n", a & b);
+    printf("OR = %d\n", a | b);
+    printf("XOR = %d\n", a ^ b);
+    printf("Left Shift = %d\n", a << 1);
+    printf("Right Shift = %d\n", a >> 1);
+    printf("NOT of a = %d\n", ~a);
+    printf("NOT of b = %d\n", ~b);
+
+    return 0;
+}
+
 # Output:
+<img width="1888" height="921" alt="image" src="https://github.com/user-attachments/assets/35766b29-f03a-4153-961f-fd26ebf2dc42" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -129,7 +234,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-1- Module 1 - FoC
 # Ex.No:5
   Develop a C program to check whether a given character is a vowel, consonant, digit, or special symbol using the ternary operator.
-# Date : 
+# Date :10/10/2026 
 # Aim:
   To develop and implement a C program that classifies a character as a vowel, consonant, digit, or special symbol using the ternary operator.
 # Algorithm:
@@ -165,7 +270,30 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+
+#include <stdio.h>
+
+int main()
+{
+    char ch = 'A';
+
+    printf("Given Character = %c\n", ch);
+
+    (ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z') ?
+        ((ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' ||
+          ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U') ?
+         printf("It is a Vowel.\n") :
+         printf("It is a Consonant.\n")) :
+    (ch >= '0' && ch <= '9') ?
+        printf("It is a Digit.\n") :
+        printf("It is a Special Symbol.\n");
+
+    return 0;
+}
+
 # Output:
+<img width="1903" height="912" alt="image" src="https://github.com/user-attachments/assets/13483c15-58f5-484c-aba8-3f932fc04abe" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
